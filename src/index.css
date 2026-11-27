@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, span, dd { text-wrap: pretty; }
+
+@keyframes wallIn {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes wallInRtl {
+  from { opacity: 0; transform: translateX(-24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.wall-enter { animation: wallIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+[dir="rtl"] .wall-enter { animation-name: wallInRtl; }
+
+@keyframes flyIn {
+  from { opacity: 0; transform: translateY(-48px) scale(0.55) rotate(-4deg); }
+  to { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+}
+.fly-in { animation: flyIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .wall-enter { animation: none; }
+  .fly-in { animation: none; }
+}
