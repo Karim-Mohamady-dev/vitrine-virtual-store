@@ -1,1 +1,191 @@
-{"cart":{"checkout":"Checkout","clear":"Clear cart","continueShopping":"Or continue shopping","empty":"Your cart is empty","emptyHint":"Tap a garment on a wall to add it here.","items":"items","remove":"Remove","shippingNote":"Demo checkout — no payment is taken and nothing is shipped.","subtotal":"Subtotal","title":"Your cart","viewCart":"View cart"},"checkout":{"address":"Delivery address","addressError":"Please enter a delivery address.","addressPh":"Street, city","back":"Back to cart","continue":"Continue shopping","email":"Email","emailError":"Enter a valid email address.","emailPh":"you@example.com","name":"Full name","nameError":"Please enter your name.","namePh":"Your name","orderNo":"Order number","place":"Place demo order","success":"Order placed!","successMsg":"Thank you — this is a demo order. No payment was taken and nothing will be shipped.","title":"Demo checkout"},"colours":{"black":"Black","blush":"Blush","charcoal":"Charcoal","cream":"Cream","dustyBlue":"Dusty blue","lilac":"Lilac","navy":"Navy","orange":"Orange","sage":"Sage","sand":"Sand","slate":"Slate","tan":"Tan","white":"White"},"footer":{"about":"VITRINE is a walk-in virtual fashion store. An original rebuild made from the frames of a SmartDuke reel — not the seller's code or templates.","contactEmail":"hello@vitrine.demo","contactNote":"Demo contact details — no real store behind this page.","contactTitle":"Contact","demo":"Demo store — no real orders, no payments.","rights":"All rights reserved."},"hero":{"badge3d":"STEP INTO THE 3D WORLD","badgeEra":"Step into a new era of fashion","badgeShop":"Shop the drop","ctaDrop":"Shop the new drop","ctaLookbook":"Explore the lookbook","eyebrow":"FRESH DROP","hoodieCaption":"Heavyweight Hoodie — $105.00","note":"Demo store — every product and price is a sample.","tagline":"Step into the next-gen shopping experience..."},"lookbook":{"cta":"Shop this look","l1d":"Heavyweight Hoodie in Orange, straight off the rack.","l1t":"Look 01 — Orange drop","l2d":"Lilac hoodie, chunky sneakers and a canvas tote.","l2t":"Look 02 — Lilac days","l3d":"Slate hoodie, black cap and a crossbody bag.","l3t":"Look 03 — Slate nights","l4d":"Cream oversized hoodie with a mini bag.","l4t":"Look 04 — Cream layer","subtitle":"Four outfits from the new drop — tap one to shop it.","title":"The lookbook"},"nav":{"cart":"Bag","catalog":"Catalog","contact":"Contact","home":"Home","lang":"العربية"},"newsletter":{"bad":"Please enter a valid email address.","hint":"One short email a month with new drops and new walls.","ok":"Thanks — you are on the list.","placeholder":"Your email address","subscribe":"Subscribe","title":"New arrivals, first"},"product":{"add":"Add to cart","added":"Added to cart","buyNow":"Buy it now","chooseColour":"Colour","chooseSize":"Size","close":"Close","details":"Product details","inWall":"Found on the","newDrop":"New drop 01","qty":"Quantity"},"products":{"backpack":{"desc":"A roomy everyday backpack in durable canvas with a padded laptop sleeve.","name":"Everyday Backpack"},"baseballCap":{"desc":"A classic six-panel cap with an adjustable strap and embroidered VITRINE logo.","name":"Baseball Cap"},"beanie":{"desc":"A soft ribbed beanie that keeps its shape — warm without the itch.","name":"Ribbed Beanie"},"bucketHat":{"desc":"A relaxed bucket hat in washed cotton, packable and sun-ready.","name":"Bucket Hat"},"canvasTote":{"desc":"A sturdy canvas tote that fits a laptop, a book and the day's shopping.","name":"Canvas Tote"},"chunkySneakers":{"desc":"Bold, cushioned chunky sneakers with a grippy sole and suede details.","name":"Chunky Sneakers"},"croppedHoodie":{"desc":"A boxy cropped hoodie with dropped shoulders and a soft brushed inside.","name":"Cropped Hoodie"},"crossbodyBag":{"desc":"A compact crossbody bag with an adjustable strap and a zipped front pocket.","name":"Crossbody Bag"},"graphicHoodie":{"desc":"A heavyweight hoodie with a chest graphic print and kangaroo pocket.","name":"Graphic Hoodie"},"heavyweightHoodie":{"desc":"The drop's hero: a 450gsm heavyweight hoodie with a double-lined hood and kangaroo pocket.","name":"Heavyweight Hoodie"},"highTopSneakers":{"desc":"High-top sneakers with ankle support, a padded collar and a retro cupsole.","name":"High-Top Sneakers"},"miniBag":{"desc":"A tiny shoulder bag for the essentials — phone, keys, card, lip balm.","name":"Mini Shoulder Bag"},"oversizedHoodie":{"desc":"An oversized fit with dropped shoulders and extra-long ribbed cuffs.","name":"Oversized Hoodie"},"runnerSneakers":{"desc":"Lightweight runners with breathable mesh and responsive foam cushioning.","name":"Runner Sneakers"},"slipOnShoes":{"desc":"Easy slip-on shoes with elastic side panels and a cushioned insole.","name":"Slip-On Shoes"},"wideBrimHat":{"desc":"A wide-brim sun hat in woven straw with a grosgrain band.","name":"Wide-Brim Hat"},"zipHoodie":{"desc":"A full-zip hoodie with two front pockets and a high collar for cold mornings.","name":"Zip Hoodie"}},"sizes":{"oneSize":"One size"},"wallColours":{"blush":"Blush","cream":"Cream","dustyBlue":"Dusty blue","hint":"Pick a swatch — the walls repaint instantly, and your choice is remembered.","sage":"Sage","slate":"Dark slate","terracotta":"Terracotta","title":"Change the wall colour"},"walls":{"bags":"Bags","bagsDesc":"Totes, crossbody bags and backpacks to finish the look.","hats":"Hats","hatsDesc":"Caps, beanies and brims for every kind of day.","hint":"Use the arrows or the dots to move between walls. Tap any garment to see it up close.","hoodies":"Hoodies","hoodiesDesc":"The new drop — heavyweight hoodies on the rack.","next":"Next wall","noMatch":"Nothing on this wall matches that search.","prev":"Previous wall","productsInWall":"pieces on this wall","search":"Search this wall…","shoes":"Shoes","shoesDesc":"Chunky sneakers, runners and slip-ons.","title":"Walk through the walls"}}
+{
+  "nav": {
+    "links": [
+      "Objects",
+      "Makers",
+      "Journal"
+    ],
+    "cart": "Basket",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "A shop of thirty objects",
+    "title": "Thirty objects, made by nine people.",
+    "subtitle": "Vitrine is a small shop for things that are made slowly: stoneware from Fustat, linen from Mahalla, brass from a workshop in Sayeda Zeinab. We keep thirty pieces and restock when they are gone.",
+    "cta": "See the thirty",
+    "secondary": "Meet the makers",
+    "badge": {
+      "label": "This month",
+      "value": "6 new pieces"
+    },
+    "photoAlt": "Handmade objects arranged on a stone shelf"
+  },
+  "categories": {
+    "items": [
+      "Stoneware · 9 pieces",
+      "Linen · 7 pieces",
+      "Brass · 6 pieces",
+      "Paper · 8 pieces"
+    ]
+  },
+  "products": {
+    "eyebrow": "The shelf",
+    "title": "Six of the thirty",
+    "intro": "Each piece is numbered and comes with the name of the person who made it.",
+    "addLabel": "Add",
+    "items": [
+      {
+        "name": "Fustat bowl no. 4",
+        "price": "EGP 1,150",
+        "meta": "Stoneware · 22 cm",
+        "tag": "New"
+      },
+      {
+        "name": "Mahalla linen throw",
+        "price": "EGP 2,400",
+        "meta": "Linen · 130 × 180",
+        "tag": ""
+      },
+      {
+        "name": "Brass candle dish",
+        "price": "EGP 780",
+        "meta": "Brass · 14 cm",
+        "tag": ""
+      },
+      {
+        "name": "Papyrus notebook",
+        "price": "EGP 420",
+        "meta": "Paper · A5",
+        "tag": "New"
+      },
+      {
+        "name": "Glazed jug",
+        "price": "EGP 1,650",
+        "meta": "Stoneware · 1.2 L",
+        "tag": "Limited"
+      },
+      {
+        "name": "Linen napkins, set of 4",
+        "price": "EGP 890",
+        "meta": "Linen · 40 × 40",
+        "tag": ""
+      }
+    ]
+  },
+  "spotlight": {
+    "eyebrow": "Piece of the month",
+    "title": "Fustat bowl no. 4",
+    "body": "Thrown on a kick wheel in Fustat, glazed in a celadon that pools at the rim. Each bowl is a little different, and the number on the base tells you which firing it came from.",
+    "specs": [
+      {
+        "label": "Diameter",
+        "value": "22 cm"
+      },
+      {
+        "label": "Clay",
+        "value": "Aswan stoneware"
+      },
+      {
+        "label": "Glaze",
+        "value": "Celadon"
+      },
+      {
+        "label": "Firing",
+        "value": "1,260 °C"
+      }
+    ],
+    "price": "EGP 1,150",
+    "photoAlt": "A glazed stoneware bowl on a stone surface"
+  },
+  "lookbook": {
+    "eyebrow": "In the studio",
+    "title": "Where the pieces are made",
+    "items": [
+      {
+        "caption": "The wheel, Fustat"
+      },
+      {
+        "caption": "Glaze buckets"
+      },
+      {
+        "caption": "The kiln, Tuesday"
+      },
+      {
+        "caption": "Linen on the loom"
+      }
+    ]
+  },
+  "press": {
+    "title": "Mentioned in",
+    "items": [
+      "Brownbook — the quiet shop",
+      "Cairo Art Review — objects worth keeping",
+      "Monocle — thirty pieces, no more"
+    ]
+  },
+  "news": {
+    "eyebrow": "Restock",
+    "title": "When a piece sells out, it stays sold out",
+    "body": "Makers work in small runs. Join the list for the next firing and we will write once, when the kiln opens.",
+    "note": "No weekly newsletter. One email per firing."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Which piece, or the restock list",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Restock list, stoneware",
+    "submit": "Send",
+    "success": "Noted. You will hear from us when the kiln opens.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Vitrine keeps thirty handmade objects from nine makers in Cairo, numbered and restocked by firing.",
+    "columns": [
+      {
+        "title": "Shop",
+        "links": [
+          "Stoneware",
+          "Linen",
+          "Brass",
+          "Paper"
+        ]
+      },
+      {
+        "title": "Studio",
+        "links": [
+          "Makers",
+          "Journal",
+          "Visits",
+          "Care guide"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Email",
+          "Instagram",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Vitrine, Cairo",
+    "note": "Ships in Egypt only. Pieces are one of a kind.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "VITRINE — Thirty objects, made by nine people.",
+    "description": "Vitrine is a small shop for things that are made slowly: stoneware from Fustat, linen from Mahalla, brass from a workshop in Sayeda Zeinab. We keep thirty pieces and restock when t"
+  }
+}
